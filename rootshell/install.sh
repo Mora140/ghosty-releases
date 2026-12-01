@@ -9,7 +9,7 @@
 # download against SHA256 (`verify`).
 # Shape from siboot's rootshell/install.sh (FrizzleM/siboot, MIT, used with
 # the author's permission).
-SHA256=2aa01fc8b0dc4bbd3f1c46f20d8cf8305738de5a8b83d53064dc7ab2589a2daf
+SHA256=2279d68d18cb78988170fd85561fc170ad9a24adbdf7797b621360b28c4a8649
 cd ~ || exit 1
 # rootshell holds this tab's curl and mkdir while Ghostly runs in another
 # tab: then only its page opens.
@@ -23,7 +23,7 @@ fi
 echo "Downloading Ghostly..."
 # No `!`: rootshell's sh may not negate. A failed download or check leaves
 # the installed bin/ghostly.wasm as it was.
-if curl -fsL --connect-timeout 20 -o bin/ghostly-new.wasm "https://raw.githubusercontent.com/Mora140/ghosty-releases/phone-next/rootshell/ghostly-2aa01fc8b0dc.wasm"; then :; else
+if curl -fsL --connect-timeout 20 -o bin/ghostly-new.wasm "https://raw.githubusercontent.com/Mora140/ghosty-releases/phone-next/rootshell/ghostly-2279d68d18cb.wasm"; then :; else
   rm -f bin/ghostly-new.wasm
   echo "Ghostly could not be downloaded, so try again."
   exit 1
