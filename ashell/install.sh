@@ -1,7 +1,7 @@
 #!/bin/sh
 # Ghostly for a-Shell (free on the App Store). Paste into a-Shell and press Return:
 #   curl -fsSL https://raw.githubusercontent.com/Mora140/ghosty-releases/phone-next/ashell/install.sh | sh
-# It puts Ghostly's installer (ghostly-326f338ea990.zip, checked against SHA256 below) in
+# It puts Ghostly's installer (ghostly-d420857d4412.zip, checked against SHA256 below) in
 # Documents/.ghostly/app and the ghostly command in Documents/bin, where
 # a-Shell looks for commands, then starts it. Run it again to update.
 #
@@ -14,8 +14,8 @@
 # cached yet moves on to the next copy too); a download that stalls is cut off
 # (--max-time, --speed-limit). Every copy is checked against SHA256 before
 # anything in it runs.
-SHA256=326f338ea9900d160037480f92dc824f6ead7e0aa2c3884da56c053f7800ae02
-ZIP=ghostly-326f338ea990.zip
+SHA256=d420857d4412a72bf1fe98338afa0e01f9107a3181e5dd93499f3a8db2c95786
+ZIP=ghostly-d420857d4412.zip
 BRANCH=phone-next
 BASES="https://raw.githubusercontent.com/Mora140/ghosty-releases/$BRANCH https://cdn.jsdelivr.net/gh/Mora140/ghosty-releases@$BRANCH https://fastly.jsdelivr.net/gh/Mora140/ghosty-releases@$BRANCH"
 
