@@ -12,9 +12,12 @@
   },
   "signin_order": [
     "https://mac-ani.jkcoxson.com",
-    "https://anisette.lillq.me"
+    "https://ani.iloader.app",
+    "https://ani2.iloader.app"
   ],
   "anisette_libraries": {
-    "https://anisette.lillq.me": "mac:lillq"
+    "https://anisette.lillq.me": "mac:lillq",
+    "https://ani.iloader.app": "mac",
+    "https://ani2.iloader.app": "mac"
   }
 }
