@@ -8,7 +8,10 @@
   "headers": {
     "User-Agent": "akd/1.0 CFNetwork/808.1.4",
     "X-Apple-App-Info": "com.apple.gs.xcode.auth",
-    "X-Xcode-Version": "14.2 (14C18)"
+    "X-Xcode-Version": "14.2 (14C18)",
+    "X-Apple-Client-App-Name": "Ghostly",
+    "X-Apple-I-Client-Bundle-Id": "com.ghostly.mobile",
+    "X-Apple-I-SRL-NO": "C02000000000"
   },
   "signin_order": [
     "https://mac-ani.jkcoxson.com",
@@ -17,7 +20,7 @@
   ],
   "anisette_libraries": {
     "https://anisette.lillq.me": "mac:lillq",
-    "https://ani.iloader.app": "mac",
+    "https://ani.iloader.app": "mac:iloader",
     "https://ani2.iloader.app": "mac"
   }
 }
