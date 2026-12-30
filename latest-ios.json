@@ -1,7 +1,7 @@
 {
-  "version": "1.7.0",
-  "ipa_url": "https://github.com/Mora140/ghosty-releases/releases/download/ios-v1.7.0/GhostlyMobile-1.7.0.ipa",
-  "sha256": "01f44e1339aaa169ce919d91985f51e8b8536ba5463da7ea457205afe365afb6",
-  "size": 44873737,
-  "release_notes": "Ghostly now works with the free WireGuard app. LocalDevVPN is no longer on the App Store, so this is the way to set up a new phone.\nSetup adds the Ghostly tunnel in a few taps, with pictures to follow. After the first time, it is one switch.\nIf you still have LocalDevVPN, you can keep using it.\nOn mobile data: join any Wi-Fi or a friend's hotspot for a moment, set a location, then keep going on mobile data until you stop.\nClearer messages when the tunnel is off or reconnecting.\nOpen-source notices are now in Settings."
+  "version": "1.7.1",
+  "ipa_url": "https://github.com/Mora140/ghosty-releases/releases/download/ios-v1.7.1/GhostlyMobile-1.7.1.ipa",
+  "sha256": "fa3f55b9107ceb554f6eb9bf8fd614f9d1aba58d7932359770f542dcac2e4ddb",
+  "size": 44882627,
+  "release_notes": "Renewing Ghostly keeps working after you delete the app and install it again.\nIf renewing can't use your earlier Apple sign-in, Ghostly asks you to sign in again instead of telling you to try again later.\nSigning in recovers by itself in more cases when Apple turns down what Ghostly saved from an earlier sign-in.\nGhostly no longer says your password is wrong when Apple turned the sign-in down for another reason."
 }
